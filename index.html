@@ -3,15 +3,31 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Rashi Bista — Sketchbook</title>
-  <meta name="description" content="Rashi Bista — Software Engineering student building AI/ML systems, web platforms and low-level networked programs." />
+  <title>Rashi Bista — Software Engineering student, ML &amp; web</title>
+  <meta name="description" content="Rashi Bista is a Software Engineering student in Nepal building machine-learning, web and systems projects. Open to internships and research collaborations." />
+  <link rel="canonical" href="https://portfolio.rashibista.com.np/" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://portfolio.rashibista.com.np/" />
+  <meta property="og:title" content="Rashi Bista — I sketch ideas &amp; ship them as code" />
+  <meta property="og:description" content="Machine learning, web platforms and systems programming. Open to internships and research collaborations." />
+  <meta property="og:image" content="https://portfolio.rashibista.com.np/assets/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Rashi Bista: I sketch ideas and ship them as code" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Rashi Bista","url":"https://portfolio.rashibista.com.np/","jobTitle":"Software Engineering student","affiliation":{"@type":"CollegeOrUniversity","name":"Pokhara University"},"address":{"@type":"PostalAddress","addressLocality":"Lalitpur","addressCountry":"NP"},"sameAs":["https://github.com/RashiBista","https://linkedin.com/in/rashi-bista","https://medium.com/@rashibista"]}
+  </script>
   <meta name="theme-color" content="#fbf6ee" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#1c1c1e" media="(prefers-color-scheme: dark)" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Kalam:wght@400;700&family=Nunito:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Kalam&family=Nunito:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=5" />
   <script>
+    document.documentElement.classList.add('js');
     // Apply saved theme before paint to avoid a flash
     (function () {
       try {
@@ -22,6 +38,7 @@
   </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <!-- SVG filters for hand-drawn wobble -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="3" /><feDisplacementMap in="SourceGraphic" scale="3" /></filter>
@@ -33,14 +50,14 @@
   <div class="scroll-progress" aria-hidden="true"><span></span></div>
 
   <header class="topbar">
-    <a href="#home" class="logo" aria-label="Back to top">
+    <a href="#home" class="logo" aria-label="rashi.sketch, back to top">
       <svg viewBox="0 0 48 48" class="logo-mark" aria-hidden="true"><path class="draw" d="M10 38 C 12 20, 18 10, 24 10 C 32 10, 32 22, 22 24 C 30 26, 36 32, 38 38" /></svg>
       <span>rashi.<em>sketch</em></span>
     </a>
-    <nav class="nav" id="nav">
-      <a href="#about"><span class="nav-num">02</span>About</a>
-      <a href="#skills"><span class="nav-num">03</span>Toolbox</a>
-      <a href="#projects"><span class="nav-num">04</span>Projects</a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#projects"><span class="nav-num">02</span>Projects</a>
+      <a href="#about"><span class="nav-num">03</span>About</a>
+      <a href="#skills"><span class="nav-num">04</span>Toolbox</a>
       <a href="#playground"><span class="nav-num">05</span>Playground</a>
       <a href="#contact"><span class="nav-num">06</span>Contact</a>
     </nav>
@@ -57,34 +74,35 @@
   <nav class="rail" aria-label="Section index">
     <ol>
       <li><a href="#home"><span class="rail-num">01</span><span class="rail-label">Home</span></a></li>
-      <li><a href="#about"><span class="rail-num">02</span><span class="rail-label">About</span></a></li>
-      <li><a href="#skills"><span class="rail-num">03</span><span class="rail-label">Toolbox</span></a></li>
-      <li><a href="#projects"><span class="rail-num">04</span><span class="rail-label">Projects</span></a></li>
+      <li><a href="#projects"><span class="rail-num">02</span><span class="rail-label">Projects</span></a></li>
+      <li><a href="#about"><span class="rail-num">03</span><span class="rail-label">About</span></a></li>
+      <li><a href="#skills"><span class="rail-num">04</span><span class="rail-label">Toolbox</span></a></li>
       <li><a href="#playground"><span class="rail-num">05</span><span class="rail-label">Playground</span></a></li>
       <li><a href="#contact"><span class="rail-num">06</span><span class="rail-label">Contact</span></a></li>
     </ol>
   </nav>
 
-  <main class="book">
+  <main class="book" id="main" tabindex="-1">
     <div class="spiral" aria-hidden="true"></div>
 
     <!-- HERO -->
     <section id="home" class="page hero">
       <div class="hero-text">
-        <p class="kicker reveal">hello, world</p>
+        <p class="kicker reveal">open to internships &amp; research</p>
         <h1 class="reveal">
           I'm <span class="hl">Rashi Bista</span><br />
           I sketch ideas &amp;<br />ship them as <span class="scribble">code<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path class="draw" d="M2 14 C 40 4, 80 18, 120 8 S 180 12, 198 6"/></svg></span>
         </h1>
-        <p class="lede reveal">Software Engineering student from Lalitpur, Nepal, working where <strong>machine learning</strong>, <strong>web platforms</strong> and <strong>systems programming</strong> meet. <span class="typed" id="typed" aria-live="polite"></span><span class="caret" aria-hidden="true">|</span></p>
+        <p class="lede reveal">Software Engineering student from Lalitpur, Nepal, working where <strong>machine learning</strong>, <strong>web platforms</strong> and <strong>systems programming</strong> meet.</p>
+        <p class="typed-line reveal" aria-hidden="true"><span class="typed" id="typed">Lately: training RL agents.</span><span class="caret">|</span></p>
         <div class="cta reveal">
           <a href="#projects" class="btn btn-primary">See my work <span aria-hidden="true">→</span></a>
-          <a href="https://github.com/RashiBista" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
+          <a href="assets/Rashi-Bista-CV.pdf" download class="btn btn-ghost">Download CV <span aria-hidden="true">↓</span></a>
         </div>
-        <ul class="stats reveal">
-          <li><b data-count="25">0</b><span>public repos</span></li>
-          <li><b data-count="9">0</b><span>ML projects</span></li>
-          <li><b data-count="3">0</b><span>languages daily</span></li>
+        <ul class="proof reveal">
+          <li><a href="https://pypi.org/project/undiff/"><b>Undiff</b><span>a testing tool, published on PyPI</span></a></li>
+          <li><a href="https://www.rashibista.com.np/"><b>PetCentre</b><span>a pet-care platform, live now</span></a></li>
+          <li><a href="https://github.com/RashiBista/lunar-lander-rl"><b>Lunar Lander</b><span>an RL agent with a 100% landing rate in testing</span></a></li>
         </ul>
       </div>
 
@@ -132,10 +150,121 @@
         <svg class="doodle d-flower spin-slow" viewBox="0 0 80 80" aria-hidden="true"><g class="petal-g"><ellipse cx="40" cy="20" rx="9" ry="15"/><ellipse cx="40" cy="20" rx="9" ry="15" transform="rotate(72 40 40)"/><ellipse cx="40" cy="20" rx="9" ry="15" transform="rotate(144 40 40)"/><ellipse cx="40" cy="20" rx="9" ry="15" transform="rotate(216 40 40)"/><ellipse cx="40" cy="20" rx="9" ry="15" transform="rotate(288 40 40)"/></g><circle cx="40" cy="40" r="6" class="core"/></svg>
       </div>
 
-      <a href="#about" class="scroll-hint" aria-label="Scroll to about">
+      <a href="#projects" class="scroll-hint" aria-label="Flip the page: go to projects">
         <span>flip the page</span>
         <svg viewBox="0 0 24 40" aria-hidden="true"><rect x="2" y="2" width="20" height="36" rx="10"/><circle cx="12" cy="12" r="3" class="wheel"/></svg>
       </a>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="page">
+      <header class="section-head reveal">
+        <h2 class="section-title">Selected projects<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path class="draw" d="M4 14 C 70 4, 200 22, 296 10"/></svg></h2>
+        <p class="section-sub">What each one is for, what I built, and how it turned out.</p>
+      </header>
+
+      <article class="feature reveal">
+        <span class="tape tape-top" aria-hidden="true"></span>
+        <div class="feature-text">
+          <p class="p-cat">Developer tool</p>
+          <h3>Undiff</h3>
+          <p class="hand-md">Your tests pass. Would they notice if a line were wrong?</p>
+          <p>Undiff undoes each piece of a code change in a temporary copy of the project, re-runs the tests, and lists the pieces nothing caught. Those are the lines to review first.</p>
+          <ul class="ticks"><li>Works with pytest, npm, cargo, go or any test command</li><li>Never edits your files, and needs no AI, account or network</li><li>Published on PyPI: <code>pipx install undiff</code></li></ul>
+          <ul class="chips" aria-label="Built with"><li>Python</li><li>Git</li><li>Testing</li><li>CLI</li></ul>
+          <p class="case-links"><a href="https://github.com/RashiBista/undiff">View code<span class="sr-only"> (Undiff)</span></a><a href="https://pypi.org/project/undiff/">See it on PyPI<span class="sr-only"> (Undiff)</span></a></p>
+        </div>
+        <figure class="terminal">
+          <pre tabindex="0" aria-label="Example Undiff output"><span class="t-dim">$</span> undiff
+Tests pass (4.4 s). 5 pieces to check.
+
+<b>UNNOTICED</b>  app/menu.py:138
+<span class="t-dim">breaks</span>     app/menu.py:12-21
+<span class="t-ok">noticed</span>    app/menu.py:3-4
+<span class="t-ok">noticed</span>    app/menu.py:27-39
+<span class="t-ok">noticed</span>    app/menu.py:44-49
+
+1 of 5 pieces can be undone and
+every test still passes.</pre>
+          <figcaption>Shortened from the example in the README</figcaption>
+        </figure>
+      </article>
+
+      <article class="feature flip reveal">
+        <span class="tape tape-top" aria-hidden="true"></span>
+        <div class="feature-text">
+          <p class="p-cat">Full-stack web platform</p>
+          <h3>PetCentre</h3>
+          <p class="hand-md">Pet owners and vets in one place.</p>
+          <p>Vets publish their open times and owners book straight into them. Once a visit is confirmed, the two can chat live. An AI assistant answers pet-care questions from its own knowledge base.</p>
+          <ul class="ticks"><li>Live chat over WebSockets with Django Channels and Redis</li><li>AI answers grounded with Gemini embeddings and pgvector</li><li>Medicine search that handles typos and everyday words</li></ul>
+          <ul class="chips" aria-label="Built with"><li>Django</li><li>PostgreSQL</li><li>pgvector</li><li>Redis</li><li>Docker</li><li>Gemini</li></ul>
+          <p class="case-links"><a href="https://www.rashibista.com.np/">Open the live site<span class="sr-only"> (PetCentre)</span></a><a href="https://github.com/RashiBista/PetCenter">View code<span class="sr-only"> (PetCentre)</span></a></p>
+        </div>
+        <figure class="shot"><img src="assets/petcentre.webp" width="960" height="600" loading="lazy" alt="PetCentre home page, with the heading Premium care for your beloved pets and a sign-in choice for pet owners" /></figure>
+      </article>
+
+      <div class="cases">
+        <article class="case reveal">
+          <span class="pin" aria-hidden="true"></span>
+          <div class="thumb"><svg aria-hidden="true" viewBox="0 0 300 150"><path class="art" d="M10 130 L60 110 L90 125 L120 128 L180 128 L210 105 L250 118 L290 100"/><path class="art-accent" d="M120 128 h60"/><g class="art-anim"><path class="art-fill" d="M138 50 h24 l6 20 h-36 z"/><path class="art" d="M134 70 l-8 18 M166 70 l8 18 M150 70 v8"/><path class="art-accent" d="M144 82 l6 14 l6 -14"/></g><circle class="art" cx="60" cy="30" r="2"/><circle class="art" cx="240" cy="40" r="2"/><circle class="art" cx="200" cy="20" r="1.5"/></svg></div>
+          <div class="case-body">
+            <p class="p-cat">Reinforcement learning</p>
+            <h3>Lunar Lander RL</h3>
+            <p>A PPO agent that learns to land a spacecraft, and a study of what happens when you change what it is rewarded for.</p>
+            <p class="result"><b>100%</b> landing rate after 3M training steps, with a mean reward of 269.4</p>
+            <p class="note">In progress: the reward-hacking and reward-shaping experiments.</p><ul class="chips" aria-label="Built with"><li>PPO</li><li>Stable-Baselines3</li><li>Gymnasium</li></ul>
+            <p class="case-links"><a href="https://github.com/RashiBista/lunar-lander-rl">View code<span class="sr-only"> (Lunar Lander RL)</span></a><a href="https://github.com/RashiBista/lunar-lander-rl/blob/main/results/videos/baseline/rl-video-episode-0.mp4">Watch it land<span class="sr-only"> (Lunar Lander RL)</span></a></p>
+          </div>
+        </article>
+        <article class="case reveal">
+          <span class="pin" aria-hidden="true"></span>
+          <div class="thumb"><svg aria-hidden="true" viewBox="0 0 300 150"><rect class="art-fill2" x="60" y="40" width="130" height="80" rx="10"/><path class="art" d="M60 62 h130 M76 100 h40"/><g class="art-anim"><circle class="art-fill" cx="210" cy="70" r="26"/><path class="art" d="M229 89 l22 22"/><path class="art-accent" d="M200 62 l20 16 M220 62 l-20 16"/></g></svg></div>
+          <div class="case-body">
+            <p class="p-cat">Classification</p>
+            <h3>Fraud Detection</h3>
+            <p>Finding the 0.17% of fraudulent payments in 284,807 card transactions, where a model that always says “fine” looks 99.8% accurate.</p>
+            <p class="result"><b>0.787</b> best PR-AUC, with XGBoost. Random Forest had the best F1 score, 0.655</p>
+            <ul class="chips" aria-label="Built with"><li>scikit-learn</li><li>XGBoost</li><li>SMOTE</li></ul>
+            <p class="case-links"><a href="https://github.com/RashiBista/Fraud_Detection">View code<span class="sr-only"> (Fraud Detection)</span></a></p>
+          </div>
+        </article>
+        <article class="case reveal">
+          <span class="pin" aria-hidden="true"></span>
+          <div class="thumb"><svg aria-hidden="true" viewBox="0 0 300 150"><rect class="art" x="70" y="20" width="160" height="110" rx="6" stroke-dasharray="6 6"/><g class="art-anim"><path class="art-fill" d="M130 120 v-40 l-10 -30 a6 6 0 0 1 11 -3 l9 24 v-30 a6 6 0 0 1 12 0 v28 v-32 a6 6 0 0 1 12 0 v34 v-26 a6 6 0 0 1 12 0 v45 c0 18 -12 30 -30 30 z"/></g><path class="art-accent" d="M70 20 h30 M70 20 v20 M230 130 h-30 M230 130 v-20"/><text x="236" y="34" font-family="JetBrains Mono" font-size="13" fill="currentColor">A</text></svg></div>
+          <div class="case-body">
+            <p class="p-cat">Computer vision</p>
+            <h3>Real-time ASL</h3>
+            <p>Reads American Sign Language letters from a webcam. YOLOv8 finds the hand, then a neural network I trained names the letter.</p>
+            <p class="result"><b>29</b> signs recognised: A–Z plus space, delete and “nothing”</p>
+            <ul class="chips" aria-label="Built with"><li>YOLOv8</li><li>TensorFlow</li><li>FastAPI</li><li>Streamlit</li></ul>
+            <p class="case-links"><a href="https://github.com/RashiBista/RealTime_ASLDetector">View code<span class="sr-only"> (Real-time ASL)</span></a></p>
+          </div>
+        </article>
+      </div>
+
+      <div class="more reveal">
+        <div class="more-head">
+          <h3>More from the sketchbook</h3>
+          <div class="filters" role="group" aria-label="Filter these projects">
+            <button class="filter active" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter" data-filter="ml" aria-pressed="false">AI / ML</button>
+            <button class="filter" data-filter="web" aria-pressed="false">Web</button>
+            <button class="filter" data-filter="systems" aria-pressed="false">Systems</button>
+            <button class="filter" data-filter="sim" aria-pressed="false">Simulations</button>
+          </div>
+        </div>
+        <ul class="more-list" id="moreList">
+          <li data-cat="ml"><a href="https://github.com/RashiBista/GraphRAG"><b>GraphRAG</b><span class="m-desc">Answering questions that span several documents. Vector-search baseline done, knowledge graph next.</span><span class="m-tag">In progress</span></a></li>
+          <li data-cat="sim"><a href="https://github.com/RashiBista/Game_of_Life"><b>Cell Architect</b><span class="m-desc">A puzzle game built on Conway’s Game of Life, with 10 levels and a sandbox.</span><span class="m-tag">Python · Pygame</span></a></li>
+          <li data-cat="systems"><a href="https://github.com/RashiBista/MyltiPlayer_RockPaperSissors"><b>Multiplayer Rock-Paper-Scissors</b><span class="m-desc">A TCP server that pairs up players and runs each match in its own thread.</span><span class="m-tag">C · POSIX</span></a></li>
+          <li data-cat="sim"><a href="https://github.com/RashiBista/Bank-Queuing"><b>Bank Queuing</b><span class="m-desc">A single-teller queue model that measures waiting time and idle time.</span><span class="m-tag">Python</span></a></li>
+          <li data-cat="web"><a href="https://github.com/RashiBista/Photo-Book"><b>Photo-Book</b><span class="m-desc">A photo album that runs in the browser, with filters, stickers and collages.</span><span class="m-tag">JavaScript</span></a></li>
+          <li data-cat="ml"><a href="https://github.com/RashiBista/background"><b>Background Remover</b><span class="m-desc">A small script that cuts the background out of images.</span><span class="m-tag">Python</span></a></li>
+          <li data-cat="ml"><a href="https://github.com/RashiBista/ASLL"><b>ASL Alphabet Model</b><span class="m-desc">Early experiments that led to the real-time ASL project.</span><span class="m-tag">Jupyter</span></a></li>
+        </ul>
+        <p class="more-all"><a href="https://github.com/RashiBista?tab=repositories">See everything on GitHub <span aria-hidden="true">→</span></a></p>
+      </div>
     </section>
 
     <!-- ABOUT -->
@@ -147,25 +276,30 @@
         <article class="card paper-lined reveal">
           <span class="tape tape-top"></span>
           <p class="hand-lg">I like problems that need a notebook <em>and</em> a terminal.</p>
-          <p>My work spans training reinforcement-learning agents, building retrieval systems that reason over knowledge graphs, and shipping full Django platforms with real users in mind. I also enjoy going low-level — writing TCP servers in C on top of POSIX sockets just to understand how things really talk to each other.</p>
-          <p>I care about reproducible experiments, honest write-ups (including what <em>didn't</em> work), and interfaces that feel friendly.</p>
+          <p>I study Software Engineering at Pokhara University, and I learn by building. That has meant training agents that land spacecraft, shipping a Django platform people can use, and writing a TCP server in C just to understand how things really talk to each other.</p>
+          <p>I care about experiments you can repeat, honest write-ups (including what <em>didn't</em> work), and interfaces that feel friendly.</p>
         </article>
         <div class="sticky-stack">
-          <div class="sticky s-pink reveal" data-tilt><h3>Currently</h3><p>Exploring GraphRAG &amp; reward shaping in RL</p></div>
+          <div class="sticky s-pink reveal" data-tilt><h3>Currently</h3><p>GraphRAG, and reward shaping in RL</p></div>
           <div class="sticky s-yellow reveal" data-tilt><h3>Based in</h3><p>Lalitpur, Nepal 🇳🇵</p></div>
           <div class="sticky s-blue reveal" data-tilt><h3>Learning</h3><p>Spanish, one word at a time</p></div>
           <div class="sticky s-green reveal" data-tilt><h3>Writing</h3><p>Stories, notes &amp; my own creations</p></div>
         </div>
       </div>
 
+      <div class="creds reveal">
+        <div><h3>Education</h3><p><b>Pokhara University</b><br />Software Engineering, Dec 2023 – Dec 2028<br />GPA 3.74 / 4.0</p></div>
+        <div><h3>Certificates</h3><p><b>AWS Academy Cloud Foundations</b>, Jun 2026<br /><b>Solutions Architecture Job Simulation</b>, Forage, Sep 2026</p></div>
+      </div>
+
       <div class="timeline reveal">
         <h3 class="timeline-title">sketch log</h3>
         <ol>
-          <li><time>Nov 2026</time><span>Game of Life rework &amp; GraphRAG pipeline</span></li>
-          <li><time>Oct 2026</time><span>Lunar Lander reward-shaping study, fraud detection, ASL alphabet model</span></li>
-          <li><time>Sep 2026</time><span>PetCentre platform, Photo-Book, background remover</span></li>
-          <li><time>Aug 2026</time><span>Multiplayer Rock-Paper-Scissors over TCP in C</span></li>
-          <li><time>Feb 2026</time><span>Real-time ASL detector with CNN + YOLO</span></li>
+          <li><time datetime="2026-12">Dec 2026</time><span>Undiff on PyPI, and Game of Life reworked into Cell Architect</span></li>
+          <li><time datetime="2026-11">Nov 2026</time><span>GraphRAG: vector-search baseline</span></li>
+          <li><time datetime="2026-10">Oct 2026</time><span>Lunar Lander baseline and fraud detection</span></li>
+          <li><time datetime="2026-08">Jun – Aug 2026</time><span>PetCentre, plus Rock-Paper-Scissors over TCP in C</span></li>
+          <li><time datetime="2025-12">Nov – Dec 2025</time><span>Real-time ASL recognition with YOLOv8 and a CNN</span></li>
         </ol>
       </div>
     </section>
@@ -180,52 +314,37 @@
         <div class="skill-card reveal">
           <div class="skill-top"><div class="skill-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="12" cy="14" r="4"/><circle cx="12" cy="34" r="4"/><circle cx="36" cy="24" r="4"/><circle cx="24" cy="24" r="4"/><path d="M16 14 L20 22 M16 34 L20 26 M28 24 L32 24"/></svg></div><h3>AI &amp; Machine Learning</h3></div>
           <p class="skill-desc">Training, evaluating and debugging models, from RL agents to real-time vision.</p>
-          <ul class="chips"><li>PyTorch</li><li>scikit-learn</li><li>Stable-Baselines3</li><li>YOLO</li><li>CNNs</li><li>OpenCV</li><li>SMOTE</li><li>Jupyter</li></ul>
+          <ul class="chips"><li>TensorFlow</li><li>PyTorch</li><li>scikit-learn</li><li>Stable-Baselines3</li><li>YOLOv8</li><li>OpenCV</li><li>NumPy</li><li>Jupyter</li></ul>
         </div>
         <div class="skill-card reveal">
           <div class="skill-top"><div class="skill-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="12" width="36" height="8" rx="2"/><rect x="6" y="24" width="36" height="8" rx="2"/><path d="M12 16h4M12 28h4"/><path d="M24 38 C 18 44, 30 44, 24 38"/></svg></div><h3>LLMs &amp; Retrieval</h3></div>
-          <p class="skill-desc">Grounding language models in documents and knowledge graphs.</p>
-          <ul class="chips"><li>RAG</li><li>GraphRAG</li><li>Knowledge graphs</li><li>Vector search</li><li>Embeddings</li></ul>
+          <p class="skill-desc">Grounding language models in real documents.</p>
+          <ul class="chips"><li>RAG</li><li>Embeddings</li><li>pgvector</li><li>Gemini API</li><li>TF-IDF</li></ul>
         </div>
         <div class="skill-card reveal">
           <div class="skill-top"><div class="skill-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="9" width="38" height="28" rx="3"/><path d="M5 16h38M17 26l-4 3 4 3M31 26l4 3-4 3M26 24l-4 10"/></svg></div><h3>Web Development</h3></div>
           <p class="skill-desc">Full-stack Django platforms and lightweight JavaScript frontends.</p>
-          <ul class="chips"><li>Django</li><li>JavaScript</li><li>HTML/CSS</li><li>WebSockets</li><li>REST</li><li>SQL</li></ul>
+          <ul class="chips"><li>Django</li><li>FastAPI</li><li>JavaScript</li><li>HTML/CSS</li><li>WebSockets</li><li>PostgreSQL</li><li>Redis</li></ul>
         </div>
         <div class="skill-card reveal">
           <div class="skill-top"><div class="skill-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 12 L18 24 L8 36"/><path d="M22 36 H40"/></svg></div><h3>Systems &amp; Languages</h3></div>
           <p class="skill-desc">Low-level networking in C and the everyday tooling around it.</p>
-          <ul class="chips"><li>Python</li><li>C</li><li>Java</li><li>POSIX sockets</li><li>TCP</li><li>Git</li><li>Linux</li></ul>
+          <ul class="chips"><li>Python</li><li>C</li><li>C++</li><li>Java</li><li>TCP sockets</li><li>POSIX threads</li><li>Docker</li><li>GitHub Actions</li><li>Linux</li></ul>
         </div>
       </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section id="projects" class="page">
-      <header class="section-head reveal">
-        <h2 class="section-title">Selected projects<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path class="draw" d="M4 14 C 70 4, 200 22, 296 10"/></svg></h2>
-        <p class="section-sub">Open any card to flip to its sketch page.</p>
-      </header>
-      <div class="filters reveal" role="tablist" aria-label="Filter projects">
-        <button class="filter active" data-filter="all" role="tab" aria-selected="true">All</button>
-        <button class="filter" data-filter="ml" role="tab" aria-selected="false">AI / ML</button>
-        <button class="filter" data-filter="web" role="tab" aria-selected="false">Web</button>
-        <button class="filter" data-filter="systems" role="tab" aria-selected="false">Systems</button>
-        <button class="filter" data-filter="sim" role="tab" aria-selected="false">Simulations</button>
-      </div>
-      <div class="projects-grid" id="projectsGrid"></div>
     </section>
 
     <!-- PLAYGROUND -->
     <section id="playground" class="page">
       <header class="section-head reveal">
         <h2 class="section-title">Playground<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path class="draw" d="M4 10 C 100 22, 200 2, 296 12"/></svg></h2>
-        <p class="section-sub">Small interactive models drawn from my repos. Go on, poke them.</p>
+        <p class="section-sub">Small interactive versions of ideas from my repos. Go on, poke them.</p>
       </header>
+      <noscript><p>The playground needs JavaScript. Everything else on this page works without it.</p></noscript>
       <div class="play-grid">
         <div class="play-card reveal">
-          <div class="play-head"><h3>Game of Life</h3><span class="tag">from Game_of_Life</span></div>
-          <canvas id="life" width="360" height="240" aria-label="Conway's Game of Life simulation. Click cells to toggle them."></canvas>
+          <div class="play-head"><h3>Game of Life</h3><span class="tag">inspired by Cell Architect</span></div>
+          <canvas id="life" width="360" height="240" role="img" aria-label="Conway's Game of Life simulation. Click cells to toggle them."></canvas>
           <div class="play-controls">
             <button class="mini" id="lifeToggle">Pause</button>
             <button class="mini" id="lifeStep">Step</button>
@@ -236,18 +355,18 @@
         </div>
 
         <div class="play-card reveal">
-          <div class="play-head"><h3>Lunar Lander</h3><span class="tag">from lunar-lander-rl</span></div>
-          <canvas id="lander" width="360" height="240" aria-label="Lunar lander mini game. Hold the thrust button or arrow keys to land gently."></canvas>
+          <div class="play-head"><h3>Lunar Lander</h3><span class="tag">you vs. my RL agent</span></div>
+          <canvas id="lander" width="360" height="240" tabindex="0" role="application" aria-label="Lunar lander mini game. While focused, use the up, left and right arrow keys to land gently on the pad."></canvas>
           <div class="play-controls">
             <button class="mini hold" id="thrust">Hold to thrust ▲</button>
             <button class="mini" id="landerReset">Reset</button>
-            <span class="gen" id="landerStatus">land softly · ↑ ← →</span>
+            <span class="gen" id="landerStatus" role="status">click, then ↑ ← →</span>
           </div>
         </div>
 
         <div class="play-card reveal">
-          <div class="play-head"><h3>Bank queue</h3><span class="tag">from Bank-Queuing</span></div>
-          <canvas id="queue" width="360" height="240" aria-label="Single-server bank queue simulation."></canvas>
+          <div class="play-head"><h3>Bank queue</h3><span class="tag">from Bank Queuing</span></div>
+          <canvas id="queue" width="360" height="240" role="img" aria-label="Single-server bank queue simulation."></canvas>
           <div class="play-controls">
             <label class="slider">arrival rate <input type="range" id="lambda" min="0.2" max="1.4" step="0.05" value="0.6"></label>
             <span class="gen">waiting <b id="qLen">0</b> · served <b id="qServed">0</b></span>
@@ -256,12 +375,12 @@
 
         <div class="play-card reveal">
           <div class="play-head"><h3>Doodle pad</h3><span class="tag">leave a sketch</span></div>
-          <canvas id="pad" width="360" height="240" aria-label="Freehand drawing pad."></canvas>
+          <canvas id="pad" width="360" height="240" role="img" aria-label="Freehand drawing pad, for mouse or touch."></canvas>
           <div class="play-controls">
             <div class="swatches" id="swatches">
-              <button class="sw active" data-c="ink" aria-label="Ink"></button>
-              <button class="sw" data-c="accent" aria-label="Accent colour"></button>
-              <button class="sw" data-c="accent2" aria-label="Second accent"></button>
+              <button class="sw active" data-c="ink" aria-pressed="true" aria-label="Ink"></button>
+              <button class="sw" data-c="accent" aria-pressed="false" aria-label="Accent colour"></button>
+              <button class="sw" data-c="accent2" aria-pressed="false" aria-label="Second accent"></button>
             </div>
             <button class="mini" id="padClear">Erase</button>
             <button class="mini" id="padSave">Save PNG</button>
@@ -280,6 +399,7 @@
           <p class="hand-lg">Let's build something together.</p>
           <p>I'm open to internships, research collaborations and interesting side projects in machine learning or web development. The fastest way to reach me is email.</p>
           <a class="btn btn-primary" href="mailto:rashi.bista59@gmail.com" data-email="rashi.bista59@gmail.com">Write to me <span aria-hidden="true">→</span></a>
+          <p class="pc-cv"><a href="assets/Rashi-Bista-CV.pdf" download>Download my CV (PDF)</a></p>
           <p class="pc-sign">— Rashi</p>
         </div>
         <div class="pc-address">
@@ -292,10 +412,10 @@
             <li><span>based</span>Lalitpur, Nepal</li>
           </ul>
           <ul class="socials">
-        <li><a href="https://github.com/RashiBista" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>GitHub</a></li>
-        <li><a href="https://linkedin.com/in/rashi-bista" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM3 9h3v12H3zM9 9h2.9v1.7c.4-.8 1.4-1.9 3.1-1.9 3.2 0 3.9 2.1 3.9 4.9V21h-3v-6.4c0-1.5 0-3.3-2-3.3s-2.3 1.6-2.3 3.2V21H9z"/></svg>LinkedIn</a></li>
-        <li><a href="https://medium.com/@rashibista" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="7" cy="12" rx="5" ry="5.5"/><ellipse cx="16" cy="12" rx="2.5" ry="5.2"/><ellipse cx="21" cy="12" rx="1" ry="4.8"/></svg>Medium</a></li>
-        <li><a href="https://discord.com/users/991353780316676236" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 5.5A16 16 0 0 0 15.6 4l-.5 1a15 15 0 0 0-6.2 0l-.5-1a16 16 0 0 0-3.9 1.5C2 9.3 1.4 13 1.7 16.6A16 16 0 0 0 6.5 19l1-1.6-1.6-.8.4-.3a11.4 11.4 0 0 0 11.4 0l.4.3-1.6.8 1 1.6a16 16 0 0 0 4.8-2.4c.4-4.2-.6-7.9-2.8-11.1zM8.7 14.5c-.9 0-1.7-.9-1.7-2s.8-2 1.7-2 1.7.9 1.7 2-.8 2-1.7 2zm6.6 0c-.9 0-1.7-.9-1.7-2s.8-2 1.7-2 1.7.9 1.7 2-.8 2-1.7 2z"/></svg>Discord</a></li>
+        <li><a href="https://github.com/RashiBista"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>GitHub</a></li>
+        <li><a href="https://linkedin.com/in/rashi-bista"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM3 9h3v12H3zM9 9h2.9v1.7c.4-.8 1.4-1.9 3.1-1.9 3.2 0 3.9 2.1 3.9 4.9V21h-3v-6.4c0-1.5 0-3.3-2-3.3s-2.3 1.6-2.3 3.2V21H9z"/></svg>LinkedIn</a></li>
+        <li><a href="https://medium.com/@rashibista"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="7" cy="12" rx="5" ry="5.5"/><ellipse cx="16" cy="12" rx="2.5" ry="5.2"/><ellipse cx="21" cy="12" rx="1" ry="4.8"/></svg>Medium</a></li>
+        <li><a href="https://discord.com/users/991353780316676236"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 5.5A16 16 0 0 0 15.6 4l-.5 1a15 15 0 0 0-6.2 0l-.5-1a16 16 0 0 0-3.9 1.5C2 9.3 1.4 13 1.7 16.6A16 16 0 0 0 6.5 19l1-1.6-1.6-.8.4-.3a11.4 11.4 0 0 0 11.4 0l.4.3-1.6.8 1 1.6a16 16 0 0 0 4.8-2.4c.4-4.2-.6-7.9-2.8-11.1zM8.7 14.5c-.9 0-1.7-.9-1.7-2s.8-2 1.7-2 1.7.9 1.7 2-.8 2-1.7 2zm6.6 0c-.9 0-1.7-.9-1.7-2s.8-2 1.7-2 1.7.9 1.7 2-.8 2-1.7 2z"/></svg>Discord</a></li>
           </ul>
         </div>
       </div>
@@ -303,33 +423,15 @@
   </main>
 
   <footer class="foot">
-    <p>Drawn &amp; coded by Rashi Bista · <span id="year"></span></p>
+    <p>Drawn &amp; coded by Rashi Bista · <span id="year">2026</span></p>
     <p class="tiny">Press <kbd>T</kbd> to switch themes</p>
   </footer>
 
-  <!-- Project modal -->
-  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
-    <div class="modal-backdrop" data-close></div>
-    <article class="modal-sheet">
-      <span class="tape tape-top"></span>
-      <button class="modal-close" data-close aria-label="Close">✕</button>
-      <div class="modal-art" id="modalArt"></div>
-      <div class="modal-body">
-        <p class="kicker" id="modalKicker"></p>
-        <h3 id="modalTitle"></h3>
-        <p id="modalDesc"></p>
-        <ul class="modal-points" id="modalPoints"></ul>
-        <ul class="chips" id="modalStack"></ul>
-        <a class="btn btn-primary" id="modalLink" target="_blank" rel="noopener">View on GitHub →</a>
-      </div>
-    </article>
-  </div>
-
   <div class="toast" id="toast" role="status" aria-live="polite" hidden>
     <span id="toastText"></span>
-    <a id="toastGmail" target="_blank" rel="noopener">Open in Gmail ↗</a>
+    <a id="toastGmail">Open in Gmail ↗</a>
   </div>
 
-  <script src="script.js?v=4"></script>
+  <script src="script.js?v=5" onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>
